@@ -11,9 +11,9 @@
 
 ### 1. ファイルを準備する
 
-- GitHubアカウントを持っている方は，[トップページ](https://mit.ynu.jp/grad_thesis_typst)から`use this template` で．自分用のレポジトリを生成してください
+- GitHubアカウントを持っている方は，[トップページ](https://github.com/mitsuyukiLab/grad_thesis_typst)から`use this template` で．自分用のレポジトリを生成してください
 
-- GitHubアカウントを持っていない方は，[トップページ](https://mit.ynu.jp/grad_thesis_typst)の `<>Code▼` から `Download ZIP` し，ZIPファイルを解凍して使用してください．
+- GitHubアカウントを持っていない方は，[トップページ](https://github.com/mitsuyukiLab/grad_thesis_typst)の `<>Code▼` から `Download ZIP` し，ZIPファイルを解凍して使用してください．
 
 ### 2. 編集&コンパイルでpdfを作成する
 
