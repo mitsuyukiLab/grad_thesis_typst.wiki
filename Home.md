@@ -31,7 +31,6 @@
 #### GitHub Pagesで自動的にローンチする(publicレポジトリまたはProプラン以上はこちら推奨)
 
 - SettingsからPagesを開き、GitHub PagesのBuild and deploymentのsourceをGitHub Actionsにしてください
-<img width="1665" height="1101" alt="スクリーンショット 2025-08-14 10 57 29" src="https://github.com/user-attachments/assets/bf74b0de-dac3-4798-aea3-8095cc5c6d24" />
 
 #### GitHub Actionsを削除する(privateレポジトリかつFreeプランの場合はこちらのみ)
 
