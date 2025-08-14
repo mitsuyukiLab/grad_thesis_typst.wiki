@@ -28,3 +28,13 @@ typst watch main.typ main.pdf
 ```
 
 詳しくは、[公式サイト](https://github.com/typst/typst?tab=readme-ov-file#usage)を参照ください．
+
+---
+
+## 困ったら？
+
+まずは[公式サイト](https://github.com/typst/typst?tab=readme-ov-file#usage)で解決策を探してみましょう。
+
+また、[Issues](https://github.com/mitsuyukiLab/grad_thesis_typst/issues?q=is%3Aissue)を見ると何か関連する問い合わせと解決策があるかもしれません。
+
+自分で解決できなそうだったら、New Issueで困っていることを投稿してみましょう。
