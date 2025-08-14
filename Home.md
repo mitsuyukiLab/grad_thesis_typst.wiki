@@ -3,23 +3,64 @@
 このテンプレートを使ったPDFファイルの仕上がりは，[GitHub PagesのPDFファイル](https://mit.ynu.jp/grad_thesis_typst/main.pdf)をご確認ください．
 
 
-## 使用方法
+# 使用方法
 
-### 0. 執筆のためのPC環境設定
+## 0. 執筆のためのPC環境設定
 
 執筆のための環境設定サンプルは[こちら](https://github.com/mitsuyukiLab/grad_thesis_typst/wiki/%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)。
 
-### 1. ファイルを準備する
+## 1. ファイルを準備する
 
-- GitHubアカウントを持っている方は，[トップページ](https://github.com/mitsuyukiLab/grad_thesis_typst)から`use this template` で．自分用のレポジトリを生成してください
+### GitHubアカウントを持っていない方
 
-- GitHubアカウントを持っていない方は，[トップページ](https://github.com/mitsuyukiLab/grad_thesis_typst)の `<>Code▼` から `Download ZIP` し，ZIPファイルを解凍して使用してください．
+[トップページ](https://github.com/mitsuyukiLab/grad_thesis_typst)の `<>Code▼` から `Download ZIP` し，ZIPファイルを解凍して使用してください．
 
-### 2. 編集&コンパイルでpdfを作成する
+### GitHubアカウントを持っている方
+
+[トップページ](https://github.com/mitsuyukiLab/grad_thesis_typst)から`use this template` で．自分用のレポジトリを生成してください
+
+おそらく特別な理由がない限り、privateレポジトリを作成すると思います。
+
+このテンプレートはデフォルトでGitHub ActionによってソースをコンパイルしPDFを作成してGitHub Pagesでローンチする設定になっています。
+(テンプレートから生成した時点では追加の設定が必要なのでGitHub Actionは失敗します)
+
+ただし、GitHub Pagesはpublicレポジトリまたは、privateレポジトリの場合はGitHub Proアカウント以上のライセンスが必要になります。
+
+以下、2つのアクションを提案しますので、どちらかを選択してください。
+
+#### GitHub Pagesで自動的にローンチする(publicレポジトリまたはProプラン以上はこちら推奨)
+
+- SettingsからPagesを開き、GitHub PagesのBuild and deploymentのsourceをGitHub Actionsにしてください
+<img width="1665" height="1101" alt="スクリーンショット 2025-08-14 10 57 29" src="https://github.com/user-attachments/assets/bf74b0de-dac3-4798-aea3-8095cc5c6d24" />
+
+#### GitHub Actionsを削除する(privateレポジトリかつFreeプランの場合はこちらのみ)
+
+例えば、以下のコマンドでレポジトリをクローンします。(HTTPSやSSHなどやり方は様々あります)
+
+```sh
+gh repo clone <your-github-accout-name>/<your-repository-name>
+```
+
+その後、以下のコマンドでmainブランチからGitHub Actionを削除します
+
+```sh
+git rm .github/workflows/gh-pages.yml
+git commit -m "remove gh-pages workflow"
+git push origin main
+```
+
+## 2. README.mdを編集する
+
+README.mdの情報を現時点でわかる範囲で書いておきます。
+GitHub上で自分のレポジトリを作成した場合には、pushも忘れずにしておきましょう
+
+## 3. 必要に応じて指導教員とレポジトリを共有する
+
+## 4. 編集&コンパイルでpdfを作成する
 
 編集するファイルはmain.typです．
 
-#### コンソールでコンパイルをする場合 (推奨)
+### コンソールでコンパイルをする場合 (推奨)
 
 以下のコマンドを実行することでファイルの変更時に自動でコンパイルを行ってpdfファイルを生成してくれます。コンパイルが失敗する場合はエラーメッセージが表示されるので、該当の場所を修正しましょう。
 
@@ -31,9 +72,9 @@ typst watch main.typ main.pdf
 
 ---
 
-## 執筆で困ったら？
+# 執筆で困ったら？
 
-まずは[公式サイト](https://github.com/typst/typst?tab=readme-ov-file#usage)で解決策を探してみましょう。
+まずは[公式サイト](https://typst.app/docs/)で解決策を探してみましょう。
 
 また、[Issues](https://github.com/mitsuyukiLab/grad_thesis_typst/issues?q=is%3Aissue)を見ると何か関連する問い合わせと解決策があるかもしれません。
 
