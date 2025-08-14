@@ -31,7 +31,7 @@ typst watch main.typ main.pdf
 
 ---
 
-## 困ったら？
+## 執筆で困ったら？
 
 まずは[公式サイト](https://github.com/typst/typst?tab=readme-ov-file#usage)で解決策を探してみましょう。
 
