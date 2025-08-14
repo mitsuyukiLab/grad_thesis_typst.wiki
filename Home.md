@@ -2,10 +2,12 @@
 
 このテンプレートを使ったPDFファイルの仕上がりは，[GitHub PagesのPDFファイル](https://mit.ynu.jp/grad_thesis_typst/main.pdf)をご確認ください．
 
-執筆のための環境設定サンプルは[こちら](https://github.com/mitsuyukiLab/grad_thesis_typst/wiki/%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)。
-
 
 ## 使用方法
+
+### 0. 執筆のためのPC環境設定
+
+執筆のための環境設定サンプルは[こちら](https://github.com/mitsuyukiLab/grad_thesis_typst/wiki/%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)。
 
 ### 1. ファイルを準備する
 
